@@ -6,8 +6,7 @@
 
 **Pick up a sealed kit, follow the route, hand it over with the seal checked, and see what each leg pays.**
 
-![version](https://img.shields.io/badge/version-0.9.0--dev.2-FF5A1F)
-![status](https://img.shields.io/badge/status-proof%20of%20concept-141414)
+![status](https://img.shields.io/badge/status-proof%20of%20concept-FF5A1F)
 ![role](https://img.shields.io/badge/role-Satellite%20%C2%B7%20Expo-6B6862)
 ![backend tests](https://img.shields.io/badge/backend%20tests-279%20tests-1E8A5F)
 

@@ -6,7 +6,7 @@
 
 **Pick up a sealed kit, follow the route, hand it over with the seal checked, and see what each leg pays.**
 
-![version](https://img.shields.io/badge/version-0.9.0--dev.1-FF5A1F)
+![version](https://img.shields.io/badge/version-0.9.0--dev.2-FF5A1F)
 ![status](https://img.shields.io/badge/status-proof%20of%20concept-141414)
 ![role](https://img.shields.io/badge/role-Satellite%20%C2%B7%20Expo-6B6862)
 ![backend tests](https://img.shields.io/badge/backend%20tests-279%20tests-1E8A5F)
@@ -54,9 +54,11 @@ The courier's app. Couriers are invited, sign in, and work legs:
 
 ## Screens
 
-| Available legs | A leg | Earnings | Settings |
-|:---:|:---:|:---:|:---:|
-| <img src="./docs/screenshots/02-queue.png" width="200" alt="Available legs" /> | <img src="./docs/screenshots/03-leg.png" width="200" alt="Leg with map, navigation and chat" /> | <img src="./docs/screenshots/04-earnings.png" width="200" alt="Earnings" /> | <img src="./docs/screenshots/05-settings.png" width="200" alt="Settings: Maps or Waze" /> |
+Captured from the live app against a local backend by its browser journey (31 of 31 checks).
+
+| Sign in | Available legs | A leg and its pay | Leg complete | Earnings |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="./docs/screenshots/sign-in.png" width="170" alt="Sign in to work" /> | <img src="./docs/screenshots/legs.png" width="170" alt="Available legs" /> | <img src="./docs/screenshots/leg.png" width="170" alt="A leg with its pay breakdown" /> | <img src="./docs/screenshots/leg-complete.png" width="170" alt="Leg complete" /> | <img src="./docs/screenshots/earnings.png" width="170" alt="Earnings" /> |
 
 ## Run it
 

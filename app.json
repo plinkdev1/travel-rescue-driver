@@ -1,14 +1,44 @@
 {
   "expo": {
     "name": "Travel Rescue Driver",
-    "slug": "rebound-driver",
+    "slug": "travel-rescue-driver",
     "scheme": "rebounddriver",
     "version": "0.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "backgroundColor": "#FFFFFF",
-    "web": { "bundler": "metro", "output": "single" },
-    "plugins": ["expo-router"],
-    "experiments": { "typedRoutes": true }
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "plinkdev",
+    "android": {
+      "package": "dev.plinkdev.travelrescue.driver"
+    },
+    "ios": {
+      "bundleIdentifier": "dev.plinkdev.travelrescue.driver"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "92ea9b95-581e-454d-b6fe-535a6f0b7ac2"
+      }
+    }
   }
 }
